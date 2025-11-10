@@ -1,0 +1,11 @@
+winget install wget
+wget --content-disposition https://bit.ly/name
+
+
+
+!pip install pandas
+!pip install numpy
+!pip install scikit-learn
+!pip install tensorflow
+!pip install matplotlib
+!pip install seaborn
